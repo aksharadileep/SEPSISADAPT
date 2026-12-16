@@ -1,0 +1,1 @@
+`build_corrected.py` is copied unchanged from the supplied `SEPSISADAPT_CORRECTED` archive. It is the downstream audit/enrichment stage, not the raw MIMIC-IV extraction pipeline. See `docs/PIPELINE_AFTER_GITHUB.md` for required inputs and invocation.
